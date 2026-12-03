@@ -2,7 +2,7 @@
 
 An independent Fall 2026 companion for **CSCS1240 — Structure and Object Oriented Problem Solving**, taught by Professor Joe Oppenheim at Corning Community College. The studio connects the original study guides to their lecture recordings and gives students a place to inspect, edit and run Python. AI-assisted instructional materials can contain errors. Check disputed details against the recording and the instructor’s guidance.
 
-[Open the studio](https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2/) · [WO-004 specification and owner recording inventory](admin/WO-004.md) · [Project status](admin/status.json)
+[Open the studio](https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2/) · [WO-004 specification and owner recording inventory](admin/WO-004.md) · [Release evidence and handoff](admin/WO-004-RELEASE.md) · [Project status](admin/status.json)
 
 ## Study in the studio
 

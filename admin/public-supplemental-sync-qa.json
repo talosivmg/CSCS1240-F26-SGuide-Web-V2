@@ -1,0 +1,41 @@
+{
+  "site": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2",
+  "checks": [
+    {
+      "name": "Sustained provider playback",
+      "video": "ysBjBxdMvwU",
+      "at": 0,
+      "attempts": [
+        {
+          "time": 0.36157510108947755
+        }
+      ]
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "ysBjBxdMvwU",
+      "at": 2895,
+      "attempts": [
+        {
+          "error": "Embedded playback is unavailable (YouTube 5). Use the timestamped YouTube link below. Retry embed"
+        },
+        {
+          "time": 2895.3510729923705
+        }
+      ]
+    },
+    {
+      "name": "Corrected Session 13 supplemental recording and verified PDF page",
+      "title": "One class, two instances",
+      "provider": "ysBjBxdMvwU",
+      "cue": "48:15",
+      "page": 10,
+      "unmappedAfterPoint": true
+    }
+  ],
+  "errors": [],
+  "checkedUTC": "2026-12-03T02:21:18.435Z",
+  "result": "passed",
+  "mediaErrors": [],
+  "mediaNetworkDiagnostics": []
+}

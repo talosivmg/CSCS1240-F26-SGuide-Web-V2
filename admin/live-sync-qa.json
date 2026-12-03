@@ -1,0 +1,71 @@
+{
+  "site": "http://127.0.0.1:8214",
+  "checks": [
+    {
+      "name": "Initial genuine playback",
+      "time": 1.014941114440918
+    },
+    {
+      "name": "Session 25 Markdown passage to real YouTube seek",
+      "sourceRange": "51:46–53:23",
+      "time": 3106.519994015259,
+      "state": "51:46 · The next revision is visible; the next lesson is not · 51:46–53:23 · PDF p. 15"
+    },
+    {
+      "name": "YouTube seek to Markdown auto-follow",
+      "time": 2295.215661917984,
+      "selected": "a-19",
+      "passageOffset": 15.703125
+    },
+    {
+      "name": "Highlight only",
+      "selected": "a-1",
+      "before": 120,
+      "after": 120
+    },
+    {
+      "name": "Independent reading and explicit return",
+      "selectedAfterReturn": "a-19"
+    },
+    {
+      "name": "Pause and resume synchronization",
+      "selectedAfterResume": "a-1"
+    },
+    {
+      "name": "Session 25 PDF reverse follow, canvas and page-control seek",
+      "page": 15,
+      "cue": "a-33",
+      "fallback": "https://youtu.be/eU49LGG63rM?t=3106"
+    },
+    {
+      "name": "Manual seek immediately supersedes PDF cue",
+      "page": 11,
+      "seconds": 2295.219725011444
+    },
+    {
+      "name": "Seek while video paused",
+      "page": 15,
+      "seconds": 3107
+    },
+    {
+      "name": "Switch to Session 14, real reverse follow",
+      "provider": "QzEXMGvlFf4",
+      "selected": "a-11"
+    },
+    {
+      "name": "Corrected Session 13 supplemental recording and verified PDF page",
+      "title": "One class, two instances",
+      "provider": "ysBjBxdMvwU",
+      "cue": "48:15",
+      "page": 10,
+      "unmappedAfterPoint": true
+    }
+  ],
+  "errors": [],
+  "checkedUTC": "2026-12-03T02:11:34.928Z",
+  "result": "passed",
+  "mediaErrors": [],
+  "mediaNetworkDiagnostics": [
+    "rr1---sn-q4flrnee.googlevideo.com: net::ERR_ABORTED"
+  ]
+}

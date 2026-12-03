@@ -1,0 +1,154 @@
+{
+  "site": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2",
+  "checks": [
+    {
+      "name": "Sustained provider playback",
+      "video": "eU49LGG63rM",
+      "at": 0,
+      "attempts": [
+        {
+          "time": 0.3615919332427978
+        }
+      ]
+    },
+    {
+      "name": "Initial genuine playback",
+      "time": 0.36559188174438473
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "eU49LGG63rM",
+      "at": 3106,
+      "attempts": [
+        {
+          "error": "Embedded playback is unavailable (YouTube 5). Use the timestamped YouTube link below. Retry embed"
+        },
+        {
+          "time": 3106.354953135422
+        }
+      ]
+    },
+    {
+      "name": "Session 25 Markdown passage to real YouTube seek",
+      "sourceRange": "51:46–53:23",
+      "time": 3106.3599530114443,
+      "state": "51:46 · The next revision is visible; the next lesson is not · 51:46–53:23 · PDF p. 15"
+    },
+    {
+      "name": "YouTube seek to Markdown auto-follow",
+      "time": 2295.2157408664857,
+      "selected": "a-19",
+      "passageOffset": 15.703125
+    },
+    {
+      "name": "Highlight only",
+      "selected": "a-1",
+      "before": 120,
+      "after": 120
+    },
+    {
+      "name": "Independent reading and explicit return",
+      "selectedAfterReturn": "a-19"
+    },
+    {
+      "name": "Pause and resume synchronization",
+      "selectedAfterResume": "a-1"
+    },
+    {
+      "name": "Session 25 PDF reverse follow, canvas and page-control seek",
+      "page": 15,
+      "cue": "a-33",
+      "fallback": "https://youtu.be/eU49LGG63rM?t=3106"
+    },
+    {
+      "name": "Manual seek immediately supersedes PDF cue",
+      "page": 11,
+      "seconds": 2296.3965249160765
+    },
+    {
+      "name": "Seek while video paused",
+      "page": 15,
+      "seconds": 3107
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "QzEXMGvlFf4",
+      "at": 0,
+      "attempts": [
+        {
+          "time": 0.35552714877319336
+        }
+      ]
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "QzEXMGvlFf4",
+      "at": 120,
+      "attempts": [
+        {
+          "error": "Embedded playback is unavailable (YouTube 5). Use the timestamped YouTube link below. Retry embed"
+        },
+        {
+          "time": 120.35171804196167
+        }
+      ]
+    },
+    {
+      "name": "Switch to Session 14, real reverse follow",
+      "provider": "QzEXMGvlFf4",
+      "selected": "a-12"
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "ysBjBxdMvwU",
+      "at": 0,
+      "attempts": [
+        {
+          "time": 0.3500478893737793
+        }
+      ]
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "ysBjBxdMvwU",
+      "at": 2895,
+      "attempts": [
+        {
+          "time": 2895.354666835968
+        }
+      ]
+    },
+    {
+      "name": "Corrected Session 13 supplemental recording and verified PDF page",
+      "title": "One class, two instances",
+      "provider": "ysBjBxdMvwU",
+      "cue": "48:15",
+      "page": 10,
+      "unmappedAfterPoint": true
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "eU49LGG63rM",
+      "at": 3106,
+      "attempts": [
+        {
+          "time": 3106.3623562002717
+        }
+      ]
+    },
+    {
+      "name": "Search to synchronized S25 passage and real playback",
+      "query": "operator overloading",
+      "searchLabel": "Seek 51:46–53:23",
+      "resultTime": 3106.3633561277925,
+      "returnedToSearch": true
+    }
+  ],
+  "errors": [],
+  "checkedUTC": "2026-12-03T02:22:00.984Z",
+  "result": "passed",
+  "mediaErrors": [],
+  "mediaNetworkDiagnostics": [
+    "rr5---sn-ab5l6nrz.googlevideo.com: net::ERR_ABORTED"
+  ]
+}

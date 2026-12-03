@@ -1,0 +1,35 @@
+{
+  "site": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2",
+  "checks": [
+    {
+      "name": "Sustained provider playback",
+      "video": "eU49LGG63rM",
+      "at": 3106,
+      "attempts": [
+        {
+          "error": "Embedded playback is unavailable (YouTube 5). Use the timestamped YouTube link below. Retry embed"
+        },
+        {
+          "error": "Embedded playback is unavailable (YouTube 5). Use the timestamped YouTube link below. Retry embed"
+        },
+        {
+          "time": 3106.363696950409
+        }
+      ]
+    },
+    {
+      "name": "Search to synchronized S25 passage and real playback",
+      "query": "operator overloading",
+      "searchLabel": "Seek 51:46–53:23",
+      "resultTime": 3106.36669697139,
+      "returnedToSearch": true
+    }
+  ],
+  "errors": [],
+  "checkedUTC": "2026-12-03T02:15:13.068Z",
+  "result": "passed",
+  "mediaErrors": [],
+  "mediaNetworkDiagnostics": [
+    "rr5---sn-ajab55-5v.googlevideo.com: net::ERR_ABORTED"
+  ]
+}

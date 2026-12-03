@@ -1,0 +1,15 @@
+{
+  "kind": "Controlled YouTube adapter failure sequence",
+  "base": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2/",
+  "checkedUTC": "2026-12-03T02:21:19.121Z",
+  "result": {
+    "fallback": "https://youtu.be/QzEXMGvlFf4?t=4380",
+    "restarted": 4380,
+    "afterManual": "https://youtu.be/QzEXMGvlFf4?t=122",
+    "observations": [
+      0,
+      4380.5,
+      122.5
+    ]
+  }
+}

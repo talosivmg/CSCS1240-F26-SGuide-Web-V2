@@ -1,0 +1,59 @@
+{
+  "checkedUTC": "2026-12-03T02:21:21.990955+00:00",
+  "site": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2/",
+  "commit": "8cfab4ba94e534286f972a0b6f66357dfa10421d",
+  "filesCompared": 167,
+  "bytesCompared": 52547915,
+  "omittedControlFile": ".nojekyll",
+  "failures": [],
+  "responseSamples": [
+    {
+      "path": "app.js",
+      "match": true,
+      "bytes": 4455,
+      "status": 200,
+      "contentType": "application/javascript",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "data/search.json",
+      "match": true,
+      "bytes": 3079496,
+      "status": 200,
+      "contentType": "application/json",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "index.html",
+      "match": true,
+      "bytes": 2539,
+      "status": 200,
+      "contentType": "text/html",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "originals/s25-comprehensive.pdf",
+      "match": true,
+      "bytes": 637186,
+      "status": 200,
+      "contentType": "application/pdf",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "vendor/pdfjs/pdf.min.mjs",
+      "match": true,
+      "bytes": 430304,
+      "status": 200,
+      "contentType": "text/javascript",
+      "cacheControl": "max-age=600"
+    },
+    {
+      "path": "vendor/pyodide/pyodide.asm.wasm",
+      "match": true,
+      "bytes": 8647684,
+      "status": 200,
+      "contentType": "application/wasm",
+      "cacheControl": "max-age=600"
+    }
+  ]
+}

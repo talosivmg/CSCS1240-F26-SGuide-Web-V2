@@ -1,0 +1,21 @@
+{
+  "testedAt": "2026-12-03T02:12:03.776Z",
+  "origin": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2/",
+  "browser": "157.0.8103.79",
+  "runtime": "Pyodide 0.29.5",
+  "passes": [
+    "Standalone lab loads without Python runtime requests.",
+    "Linked list visits three nodes and handles an empty chain; previous and reset restore earlier states.",
+    "Bubble sort ends with [1, 2, 3, 3] for the duplicate-value example.",
+    "AND, OR, XOR yield 2, 14, 12 for operands 10 and 6. Each final step highlights its Python return line.",
+    "Embedded lab expands in a native dialog, Escape restores focus, and all three labs fit a 375 CSS-pixel viewport.",
+    "Copy code places the complete multiline working source on the clipboard.",
+    "On-demand Pyodide returned '→ 2' and matching object identities for two names bound to the same list. Completed in 0.02 s with Python 3.13.2.",
+    "Multiline stdin, Unicode stdout, and separate stderr styling verified.",
+    "Missing project modules produce a Python traceback. A worker can write and read a temporary file; a later run gets FileNotFoundError.",
+    "Infinite loops were manually cancelled and automatically terminated at the eight-second deadline. A fresh run succeeded, console output was capped at 64 KiB, and reset restored the original source.",
+    "Unmount terminated an active run and removed the editor.",
+    "Through the normal Code Explorer deep link, Session 19 listing 2 retained its original comment and produced the guide's True/False output. Normal navigation opened the requested bitwise lab and cleaned up the runner."
+  ],
+  "uncaughtPageErrors": []
+}

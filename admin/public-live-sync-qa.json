@@ -1,0 +1,113 @@
+{
+  "site": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2",
+  "checks": [
+    {
+      "name": "Sustained provider playback",
+      "video": "eU49LGG63rM",
+      "at": 0,
+      "attempts": [
+        {
+          "time": 0.35815912969970704
+        }
+      ]
+    },
+    {
+      "name": "Initial genuine playback",
+      "time": 0.3611589122619629
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "eU49LGG63rM",
+      "at": 3106,
+      "attempts": [
+        {
+          "time": 3106.3580712002718
+        }
+      ]
+    },
+    {
+      "name": "Session 25 Markdown passage to real YouTube seek",
+      "sourceRange": "51:46–53:23",
+      "time": 3106.366071097275,
+      "state": "51:46 · The next revision is visible; the next lesson is not · 51:46–53:23 · PDF p. 15"
+    },
+    {
+      "name": "YouTube seek to Markdown auto-follow",
+      "time": 2295.219557011444,
+      "selected": "a-19",
+      "passageOffset": 15.703125
+    },
+    {
+      "name": "Highlight only",
+      "selected": "a-1",
+      "before": 120,
+      "after": 120
+    },
+    {
+      "name": "Independent reading and explicit return",
+      "selectedAfterReturn": "a-19"
+    },
+    {
+      "name": "Pause and resume synchronization",
+      "selectedAfterResume": "a-1"
+    },
+    {
+      "name": "Session 25 PDF reverse follow, canvas and page-control seek",
+      "page": 15,
+      "cue": "a-33",
+      "fallback": "https://youtu.be/eU49LGG63rM?t=3106"
+    },
+    {
+      "name": "Manual seek immediately supersedes PDF cue",
+      "page": 11,
+      "seconds": 2295.213976125885
+    },
+    {
+      "name": "Seek while video paused",
+      "page": 15,
+      "seconds": 3107
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "QzEXMGvlFf4",
+      "at": 0,
+      "attempts": [
+        {
+          "time": 0.3602749713897705
+        }
+      ]
+    },
+    {
+      "name": "Observed provider playback interruption",
+      "video": "QzEXMGvlFf4",
+      "at": 4380,
+      "attempts": [
+        {
+          "error": "Embedded playback is unavailable (YouTube 5). Use the timestamped YouTube link below. Retry embed"
+        },
+        {
+          "error": "Embedded playback is unavailable (YouTube 5). Use the timestamped YouTube link below. Retry embed"
+        },
+        {
+          "error": "Waiting for sustained playback timed out"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "checkedUTC": "2026-12-03T02:16:54.978Z",
+  "result": "failed",
+  "failure": "Sustained real playback unavailable for QzEXMGvlFf4 at 4380",
+  "diagnostic": {
+    "url": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2/#workspace?guide=s14-comprehensive&format=md&cue=a-50",
+    "state": "No corresponding passage is established at 0:01.",
+    "player": "Embedded lecture connected.",
+    "providerState": 1,
+    "seconds": 23.49880309727478,
+    "view": "auto"
+  },
+  "mediaErrors": [],
+  "mediaNetworkDiagnostics": [
+    "rr5---sn-ajab55-5v.googlevideo.com: net::ERR_ABORTED"
+  ]
+}

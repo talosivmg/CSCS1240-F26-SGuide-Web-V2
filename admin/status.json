@@ -2,19 +2,50 @@
   "workOrder": "WO-004",
   "specification": "Creative Specification Revision 1.2",
   "role": "Developer 02",
-  "phase": "deployment candidate",
   "site": "Python Learning Studio",
-  "sourceRevision": "feb9ca208236f06ef9da52329f71e04a2b3d1610",
-  "v1Release": "6bc2edc458ba8e98ef80c8445c8e2ab3e35e92cc",
+  "status": "released",
+  "handoff": "Planning 01 for comparative evaluation",
+  "dateNewYork": "2026-12-02",
+  "liveURL": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2/",
+  "repository": "https://github.com/talosivmg/CSCS1240-F26-SGuide-Web-V2",
+  "releaseTag": "v2.0.0",
+  "releaseCommitRef": "refs/tags/v2.0.0^{}",
   "sourceBranch": "main",
   "publishDirectory": "/docs",
-  "checks": {
-    "source": "passed",
-    "runtime": "passed locally",
-    "layout": "passed locally",
-    "accessibility": "seven routes passed automated WCAG A/AA checks",
-    "publicDeployment": "pending",
-    "synchronization": "in final browser verification"
+  "educationalSourceRevision": "feb9ca208236f06ef9da52329f71e04a2b3d1610",
+  "v1ReleaseCommit": "6bc2edc458ba8e98ef80c8445c8e2ab3e35e92cc",
+  "publicApplicationTree": "a2ac155c40b4ac9e6c3099acfe1b6be4571d3525",
+  "applicationCheckpoint": "8cfab4ba94e534286f972a0b6f66357dfa10421d",
+  "checkpoints": [
+    "18544d58a20b230a1989dbdf30da1456aa26fd85",
+    "f86654c79f05ae67e223afab85f1578c77caf824",
+    "700449c38b6236e36a95a36d829b0a2e83d5bcbd",
+    "8cfab4ba94e534286f972a0b6f66357dfa10421d"
+  ],
+  "coverage": {
+    "sections": 1267,
+    "listings": 1535,
+    "tables": 421,
+    "pdfPages": 1050,
+    "anchors": 3310,
+    "pdfAnchors": 3239,
+    "ranges": 943,
+    "listingsWithCommentMarkers": 738,
+    "guides": 32,
+    "comprehensive": 24,
+    "supplemental": 8,
+    "python": 668
   },
-  "pendingIntegration": "Owner identification and authorization of the animation pilot."
+  "qa": {
+    "publicFilesMatched": 167,
+    "suppliedRecordingsVerified": 36,
+    "pairedSuppliedRecordings": 23,
+    "automatedAccessibility": "Seven views, zero violations in tested WCAG A/AA rule set",
+    "synchronization": "Actual playback, both directions, two formats, three modes, comprehensive and supplemental editions",
+    "pythonAndLab": "12 public browser checks passed",
+    "knownExternalCondition": "Intermittent YouTube player error 5. Retry at the requested passage or open the timestamped original.",
+    "finalCombinedPublicPlayback": "passed; see admin/public-release-sync.json"
+  },
+  "deferred": "External animation pilot awaits owner source identification and authorization.",
+  "report": "admin/WO-004-RELEASE.md"
 }

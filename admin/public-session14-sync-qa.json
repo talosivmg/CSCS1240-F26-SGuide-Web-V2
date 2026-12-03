@@ -1,0 +1,40 @@
+{
+  "site": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-V2",
+  "checks": [
+    {
+      "name": "Sustained provider playback",
+      "video": "QzEXMGvlFf4",
+      "at": 0,
+      "attempts": [
+        {
+          "time": 0.3617858512268066
+        }
+      ]
+    },
+    {
+      "name": "Sustained provider playback",
+      "video": "QzEXMGvlFf4",
+      "at": 120,
+      "attempts": [
+        {
+          "error": "Embedded playback is unavailable (YouTube 5). Use the timestamped YouTube link below. Retry embed"
+        },
+        {
+          "time": 120.35482288937378
+        }
+      ]
+    },
+    {
+      "name": "Switch to Session 14, real reverse follow",
+      "provider": "QzEXMGvlFf4",
+      "selected": "a-12"
+    }
+  ],
+  "errors": [],
+  "checkedUTC": "2026-12-03T02:20:16.885Z",
+  "result": "passed",
+  "mediaErrors": [],
+  "mediaNetworkDiagnostics": [
+    "rr2---sn-ab5l6nry.googlevideo.com: net::ERR_ABORTED"
+  ]
+}

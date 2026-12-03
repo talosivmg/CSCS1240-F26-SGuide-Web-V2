@@ -1,0 +1,29 @@
+{
+  "checkedUTC": "2026-12-03T02:17:41.114793+00:00",
+  "publicationRemote": "https://github.com/talosivmg/CSCS1240-F26-SGuide-Web-V2.git",
+  "sourceHEAD": "feb9ca208236f06ef9da52329f71e04a2b3d1610",
+  "v1ReleaseTag": "6bc2edc458ba8e98ef80c8445c8e2ab3e35e92cc",
+  "observedV1Main": "6c91c167f0733824843b44c305d8f0343030665e",
+  "links": [
+    {
+      "url": "https://talosivmg.github.io/CSCS1240-F26-SGuide-Web-Project/",
+      "httpStatus": 200
+    },
+    {
+      "url": "https://github.com/talosivmg/CSCS1240-F26-Study-Guides/tree/main/sessions%20md",
+      "httpStatus": 200
+    },
+    {
+      "url": "https://github.com/talosivmg/CSCS1240-F26-Study-Guides/tree/main/sessions%20pdf",
+      "httpStatus": 200
+    },
+    {
+      "url": "https://github.com/talosivmg/CSCS1240-F26-Study-Guides/tree/main/supplemental%20md",
+      "httpStatus": 200
+    },
+    {
+      "url": "https://github.com/talosivmg/CSCS1240-F26-Study-Guides/tree/main/supplemental%20pdf",
+      "httpStatus": 200
+    }
+  ]
+}
