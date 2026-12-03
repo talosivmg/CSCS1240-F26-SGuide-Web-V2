@@ -1,0 +1,4 @@
+* text=auto
+docs/originals/** -text
+docs/data/** text eol=lf
+admin/WO-004.md -text
