@@ -3,7 +3,6 @@ const cards = [
   [
     "workspace",
     "book-open",
-    "Read & watch",
     "Study workspace",
     "Read annotated guides alongside the lecture. Follow a timestamp in either direction.",
     "sage",
@@ -11,7 +10,6 @@ const cards = [
   [
     "search",
     "search",
-    "Find a passage",
     "Knowledge explorer",
     "Search definitions, worked examples and exact Python syntax across every edition.",
     "peach",
@@ -19,7 +17,6 @@ const cards = [
   [
     "code",
     "square-terminal",
-    "Work with code",
     "Code explorer",
     "Inspect original listings, edit a working copy and run Python in your browser.",
     "lilac",
@@ -27,7 +24,6 @@ const cards = [
   [
     "lab",
     "workflow",
-    "Trace a concept",
     "Visual learning lab",
     "Step through a linked list, a sort or a bitwise operation and watch the state change.",
     "blue",
@@ -52,7 +48,7 @@ export function home(host) {
        `<div>${icon(i, 23)}<span><strong>${n}</strong><small>${t}</small></span></div>`,
    )
    .join("")}</div>
- <section class="tools-section"><div class="section-title"><div><div class="eyebrow">Workspace directory</div><h2>Explore the studio</h2></div></div><div class="cards">${cards.map(([url, i, k, title, desc, color]) => `<a class="toolcard" href="#${url}"><div class="cardtop"><span class="iconbox ${color}">${icon(i, 24)}</span>${icon("chevron-right", 17)}</div><h3>${title}</h3><p>${desc}</p></a>`).join("")}</div></section>
+ <section class="tools-section"><div class="section-title"><div><div class="eyebrow">Workspace directory</div><h2>Explore the studio</h2></div></div><div class="cards">${cards.map(([url, i, title, desc, color]) => `<a class="toolcard" href="#${url}"><div class="cardtop"><span class="iconbox ${color}">${icon(i, 24)}</span>${icon("chevron-right", 17)}</div><h3>${title}</h3><p>${desc}</p></a>`).join("")}</div></section>
  <section class="featured"><div class="feature-icon">${icon("list-tree", 38)}</div><div><div class="eyebrow">Session 25 · October 28</div><h2>Counting and indexing a doubly linked list</h2><p>Trace <code>count</code> and <code>at</code>, then revisit the instructor’s discussion of operator overloading.</p></div>${button(go("workspace", { guide: "s25-comprehensive" }), "Study session", "book-open")}</section>
  <section class="source-area"><div><div class="eyebrow">Original resources</div><h2>Study-guide library</h2><p>The 24 comprehensive guides and eight supplemental editions preserve annotated code, execution tables, syntax references, debugging methods and worked examples.</p><div class="source-links">${[
    ["Comprehensive PDFs", "sessions pdf"],

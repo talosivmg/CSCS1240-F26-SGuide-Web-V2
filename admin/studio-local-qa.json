@@ -1,13 +1,13 @@
 {
   "base": "http://127.0.0.1:8214/",
-  "utc": "2026-12-03T02:08:26.158Z",
+  "utc": "2026-12-03T02:14:30.362Z",
   "checks": [
     {
       "name": "Initial resource cost and lazy loading",
       "result": {
         "resources": 12,
-        "bytes": 133250,
-        "domMs": 43
+        "bytes": 140012,
+        "domMs": 40
       }
     },
     {
@@ -27,11 +27,24 @@
       "result": "10 matching sections"
     },
     {
+      "name": "Related concepts and exact syntax",
+      "result": "Glossary expansions labeled separately; __iter__, == and fruit[2] returned literal source markup."
+    },
+    {
       "name": "Session and reader restoration",
       "result": {
         "session": 25,
         "scrollBefore": 20639,
         "scrollAfter": 20639
+      }
+    },
+    {
+      "name": "Fractional cue boundaries from Session 32",
+      "result": {
+        "point": true,
+        "range": true,
+        "before": true,
+        "after": true
       }
     },
     {

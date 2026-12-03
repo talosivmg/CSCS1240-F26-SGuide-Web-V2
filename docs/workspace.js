@@ -14,8 +14,12 @@ import {
 import { lecturePlayer } from "./lecture-player.js";
 
 export function matchAt(anchors, time, preferred) {
-  const sec = Math.floor(time),
-    covers = (a) => sec >= a.start && sec <= (a.end ?? a.start);
+  // A point stays visible for one second of playback. Keep fractional source cues precise.
+  const covers = (a) => {
+    if (time < a.start) return false;
+    if (a.end === null) return time < a.start + 1;
+    return Number.isInteger(a.end) ? time < a.end + 1 : time <= a.end;
+  };
   const hit = anchors.find((a) => a.id === preferred && covers(a));
   if (hit) return hit;
   return (
@@ -76,7 +80,6 @@ export async function workspace(host, params) {
     queueFollow = false;
   if (format !== "pdf") format = "md";
   const title = guide?.title || lecture.topic;
-  const selectedSession = guide?.session || supplied?.session;
   const sessions = [...new Set(lib.guides.map((g) => g.session))];
   const desc = guide
     ? `Session ${guide.session} · ${guide.edition} edition`
@@ -96,8 +99,10 @@ export async function workspace(host, params) {
     scroller = $("#reader-scroll"),
     reader = $("#reader");
   const player = lecturePlayer($("#player-pane"), video, position, (sec) => {
+    if (actual === null || Math.floor(sec) !== Math.floor(actual)) {
+      put("video." + video, Math.floor(sec));
+    }
     actual = sec;
-    put("video." + video, Math.floor(sec));
     sync();
   });
   const range = $(".panel-width input");

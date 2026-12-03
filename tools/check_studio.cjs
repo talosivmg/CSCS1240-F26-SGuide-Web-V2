@@ -125,6 +125,18 @@ const record = (name, result) => evidence.checks.push({ name, result });
         "fruit[2]",
     );
     record("Exact bracket syntax", await read(".listcount"));
+    for (const term of ["__iter__", "==", "operator overloading"]) {
+      await page.locator("#query").fill(term);
+      await page.waitForFunction(t => [...document.querySelectorAll(".result mark")].some(m => m.textContent.toLowerCase() === t), term);
+      assert(await page.locator(".result").count() > 0);
+    }
+    await page.locator("#query").fill("base two");
+    await page.locator("#related").check();
+    await page.waitForSelector(".result .meta");
+    await page.waitForFunction(()=>[...document.querySelectorAll(".meta")].some(n=>n.textContent.includes("Related concept")));
+    record("Related concepts and exact syntax", "Glossary expansions labeled separately; __iter__, == and fruit[2] returned literal source markup.");
+    await page.locator("#related").uncheck();
+    await page.locator("#query").fill("fruit[2]");
     await page.locator("#filter-session").selectOption("25");
     await page.locator("#filter-edition").selectOption("comprehensive");
     await page.waitForTimeout(250);
@@ -240,6 +252,17 @@ const record = (name, result) => evidence.checks.push({ name, result });
     await goto("#story");
     await page.locator("dialog").waitFor({ state: "attached" });
     await audit("story");
+    const fractional=await page.evaluate(async()=>{
+      const {matchAt}=await import("./workspace.js");
+      const response=await fetch("data/guides/s32-comprehensive.json");
+      const anchors=(await response.json()).sections.flatMap(s=>s.anchors);
+      const point=anchors.find(a=>a.start===178.65&&a.end===null);
+      const range=anchors.find(a=>a.start===178.65&&a.end===180.65);
+      return {point:matchAt([point],178.7)?.id===point.id,range:matchAt([range],180.6)?.id===range.id,
+        before:matchAt([range],178.6)===null,after:matchAt([range],180.7)===null};
+    });
+    assert(Object.values(fractional).every(Boolean));
+    record("Fractional cue boundaries from Session 32", fractional);
     assert.deepEqual(evidence.browserExceptions, []);
     assert.deepEqual(evidence.httpErrors, []);
     record(

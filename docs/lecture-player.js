@@ -1,4 +1,4 @@
-import { clock, esc, icon } from "./common.js";
+import { clock, icon } from "./common.js";
 let apiRequest;
 function loadAPI() {
   if (window.YT?.Player) return Promise.resolve(window.YT);
@@ -59,11 +59,11 @@ export function lecturePlayer(host, video, initial, onPosition) {
       return;
     pending = null;
     seconds = time;
-    if (lastActual !== Math.floor(time)) {
-      lastActual = Math.floor(time);
+    if (lastActual === time) return;
+    if (lastActual === null || Math.floor(lastActual) !== Math.floor(time))
       updateLink();
-      onPosition(time);
-    }
+    lastActual = time;
+    onPosition(time);
   }
   function error(message) {
     ready = false;
@@ -116,7 +116,7 @@ export function lecturePlayer(host, video, initial, onPosition) {
             e.target.getIframe().title = "Lecture recording " + video;
             status.textContent = "Embedded lecture connected.";
             suppressUntil = performance.now() + 1200;
-            if (pending !== null && Math.floor(pending) !== initialSeek)
+            if (pending !== null && pending !== initialSeek)
               e.target.seekTo(pending, true);
             e.target.playVideo();
             timer = setInterval(tick, 350);

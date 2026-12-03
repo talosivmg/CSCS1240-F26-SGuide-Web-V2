@@ -85,7 +85,7 @@ export async function search(host, params) {
   $("#filter-session").value = state.session;
   $("#related").checked = state.related;
   let version = 0,
-    limit = 16,
+    limit = params.size ? 16 : state.limit || 16,
     timer;
   async function update() {
     const token = ++version;
@@ -208,7 +208,16 @@ export async function search(host, params) {
     update();
   };
   await update();
+  if (!params.size && host.isConnected && state.scroll)
+    window.scrollTo(0, state.scroll);
   return () => {
+    if (host.isConnected)
+      put("searchState", {
+        ...state,
+        q: $("#query").value,
+        limit,
+        scroll: window.scrollY,
+      });
     clearTimeout(timer);
     version++;
   };
