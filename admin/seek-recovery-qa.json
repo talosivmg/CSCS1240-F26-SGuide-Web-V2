@@ -1,0 +1,15 @@
+{
+  "kind": "Controlled YouTube adapter failure sequence",
+  "base": "http://127.0.0.1:8214/",
+  "checkedUTC": "2026-12-03T02:19:53.925Z",
+  "result": {
+    "fallback": "https://youtu.be/QzEXMGvlFf4?t=4380",
+    "restarted": 4380,
+    "afterManual": "https://youtu.be/QzEXMGvlFf4?t=122",
+    "observations": [
+      0,
+      4380.5,
+      122.5
+    ]
+  }
+}

@@ -29,6 +29,7 @@ export function lecturePlayer(host, video, initial, onPosition) {
     ready = false,
     closed = false,
     pending = null,
+    retryTarget = initial || null,
     suppressUntil = 0,
     timer,
     watchdog,
@@ -50,7 +51,17 @@ export function lecturePlayer(host, video, initial, onPosition) {
     if (!ready || closed || failed) return;
     const time = player.getCurrentTime?.(),
       state = player.getPlayerState?.();
-    if (!Number.isFinite(time) || state === -1 || state === 5) return;
+    if (!Number.isFinite(time) || ![0, 1, 2].includes(state)) return;
+    // An iframe can briefly report zero or the requested time just before a decoder failure.
+    // Keep the requested destination available for retry until playback advances there.
+    if (
+      retryTarget !== null &&
+      state === 1 &&
+      time > retryTarget + 0.15 &&
+      time < retryTarget + 5
+    ) {
+      retryTarget = null;
+    }
     if (
       pending !== null &&
       Math.abs(time - pending) > 3 &&
@@ -71,6 +82,11 @@ export function lecturePlayer(host, video, initial, onPosition) {
     loading = false;
     clearTimeout(watchdog);
     clearInterval(timer);
+    if (retryTarget !== null) {
+      seconds = retryTarget;
+      pending = retryTarget;
+      updateLink();
+    }
     status.textContent = message + " Use the timestamped YouTube link below. ";
     const retry = document.createElement("button");
     retry.type = "button";
@@ -79,6 +95,8 @@ export function lecturePlayer(host, video, initial, onPosition) {
       player?.destroy?.();
       player = null;
       failed = false;
+      pending = retryTarget ?? seconds;
+      lastActual = null;
       start();
     };
     status.append(retry);
@@ -139,6 +157,7 @@ export function lecturePlayer(host, video, initial, onPosition) {
   function seek(to) {
     seconds = to;
     pending = to;
+    retryTarget = to;
     lastActual = null;
     updateLink();
     if (ready) {
