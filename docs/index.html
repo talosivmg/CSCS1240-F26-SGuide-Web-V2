@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#16473f" />
+    <meta
+      name="description"
+      content="Read complete CSCS1240 study guides, follow the original lectures, and explore Python interactively. An independent Fall 2026 course companion."
+    />
+    <title>Python Learning Studio · CSCS1240</title>
+    <link rel="icon" href="studio.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="studio.css" />
+    <link rel="stylesheet" href="readers.css" />
+    <link rel="stylesheet" href="tools.css" />
+    <link rel="stylesheet" href="story.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <aside id="rail">
+      <a class="brand" href="#home" aria-label="Python Studio home"
+        ><img src="studio.svg" alt="" width="40" height="40" /><span
+          >Python <strong>Studio</strong></span
+        ></a
+      ><button id="mobile-close" class="iconbtn" aria-label="Close navigation">
+        ×
+      </button>
+      <nav aria-label="Studio navigation" id="nav"></nav>
+      <div class="railfoot">
+        <span class="college-monogram">C<span>³</span></span>
+        <div>Corning<br /><strong>Community College</strong></div>
+      </div>
+    </aside>
+    <button id="shade" aria-label="Close navigation"></button>
+    <div id="shell">
+      <header class="topbar">
+        <div class="crumb">
+          <button
+            class="iconbtn"
+            id="collapse"
+            aria-label="Toggle navigation"
+            aria-controls="rail"
+          ></button
+          ><span class="divider"></span><span>Studio</span
+          ><span aria-hidden="true">/</span
+          ><strong id="location">Overview</strong>
+        </div>
+        <a
+          class="quicksearch"
+          href="#search"
+          aria-label="Search the guide library"
+          ><span id="search-icon"></span><span>Search library</span
+          ><kbd>Ctrl K</kbd></a
+        >
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer>
+        <span>Python Learning Studio · CSCS1240 · Fall 2026</span
+        ><a href="#story">Credits &amp; provenance</a>
+      </footer>
+    </div>
+    <noscript
+      >Enable JavaScript to use the studio, or
+      <a href="https://github.com/talosivmg/CSCS1240-F26-Study-Guides"
+        >read the original resources</a
+      >.</noscript
+    >
+  </body>
+</html>

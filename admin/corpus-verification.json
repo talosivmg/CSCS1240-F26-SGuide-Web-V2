@@ -1,0 +1,40 @@
+{
+  "revision": "feb9ca208236f06ef9da52329f71e04a2b3d1610",
+  "checks": {
+    "originalByteComparisons": 64,
+    "fullDocumentTextComparisons": 32,
+    "tables": 421,
+    "exactCodeComparisons": 1535,
+    "indexedSections": 1267,
+    "renderedSeekControls": 3310,
+    "mappedPdfControls": 3239,
+    "excludedFalsePositiveFixtures": 9
+  },
+  "verifiedCases": {
+    "session25": {
+      "section": "sec-15",
+      "id": "a-33",
+      "label": "51:46–53:23",
+      "start": 3106,
+      "end": 3203,
+      "page": 15,
+      "context": "The alternate direction was operator overloading: define what an existing operator means for this class. The right-hand buffer already contained a line illustrating the desired spelling. Writing that line is not the same as implementing subscription. The instructor says the current class does not support that operation; no bracket traceback or working custom bracket implementation is visible. In the displayed driver this line is after the empty-item reset and outside the handler. If it fails as predicted, the later color and tuple scratch lines are never reached in that run. (51:46–53:23.)"
+    },
+    "session13Supplement": [
+      [
+        2895,
+        3
+      ],
+      [
+        2895,
+        10
+      ]
+    ],
+    "session26MixedNotation": {
+      "label": "02:14–02:15:10",
+      "start": 8040,
+      "end": 8110,
+      "page": 43
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "stages": [
+    "Put the recording on a timeline",
+    "Check which revision actually ran",
+    "Follow one value through the program",
+    "Read it as a student would"
+  ],
+  "keyboard": "Home, ArrowDown and Escape verified",
+  "gallery": "Both full images decoded on demand; dialogs closed with Escape",
+  "breakpoints": [
+    {
+      "width": 1280,
+      "scrollWidth": 1280
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320
+    }
+  ],
+  "errors": [],
+  "checkedUTC": "2026-12-03T02:03:28.872Z"
+}

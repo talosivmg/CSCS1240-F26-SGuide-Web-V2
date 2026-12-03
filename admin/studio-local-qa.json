@@ -1,0 +1,252 @@
+{
+  "base": "http://127.0.0.1:8214/",
+  "utc": "2026-12-03T02:08:26.158Z",
+  "checks": [
+    {
+      "name": "Initial resource cost and lazy loading",
+      "result": {
+        "resources": 12,
+        "bytes": 133250,
+        "domMs": 43
+      }
+    },
+    {
+      "name": "Search to passage and PDF",
+      "result": {
+        "literalMatches": 4,
+        "seekAction": "#workspace?guide=s25-comprehensive&cue=a-33&section=sec-15&format=md&play=1",
+        "page": 15,
+        "canvasPixels": [
+          665,
+          861
+        ]
+      }
+    },
+    {
+      "name": "Exact bracket syntax",
+      "result": "10 matching sections"
+    },
+    {
+      "name": "Session and reader restoration",
+      "result": {
+        "session": 25,
+        "scrollBefore": 20639,
+        "scrollAfter": 20639
+      }
+    },
+    {
+      "name": "Keyboard and mobile navigation",
+      "result": "Ctrl+K opens search, Escape closes navigation. All seven routes fit the five tested widths."
+    }
+  ],
+  "browserExceptions": [],
+  "httpErrors": [],
+  "accessibility": [
+    {
+      "route": "home",
+      "violations": []
+    },
+    {
+      "route": "search",
+      "violations": []
+    },
+    {
+      "route": "workspace",
+      "violations": []
+    },
+    {
+      "route": "code",
+      "violations": []
+    },
+    {
+      "route": "lectures",
+      "violations": []
+    },
+    {
+      "route": "lab",
+      "violations": []
+    },
+    {
+      "route": "story",
+      "violations": []
+    }
+  ],
+  "sizes": [
+    {
+      "width": 1440,
+      "route": "home",
+      "actual": 1440
+    },
+    {
+      "width": 1440,
+      "route": "workspace?guide=s25-comprehensive&format=md",
+      "actual": 1440
+    },
+    {
+      "width": 1440,
+      "route": "search",
+      "actual": 1440
+    },
+    {
+      "width": 1440,
+      "route": "lectures",
+      "actual": 1440
+    },
+    {
+      "width": 1440,
+      "route": "code",
+      "actual": 1440
+    },
+    {
+      "width": 1440,
+      "route": "lab",
+      "actual": 1440
+    },
+    {
+      "width": 1440,
+      "route": "story",
+      "actual": 1440
+    },
+    {
+      "width": 1024,
+      "route": "home",
+      "actual": 1024
+    },
+    {
+      "width": 1024,
+      "route": "workspace?guide=s25-comprehensive&format=md",
+      "actual": 1024
+    },
+    {
+      "width": 1024,
+      "route": "search",
+      "actual": 1024
+    },
+    {
+      "width": 1024,
+      "route": "lectures",
+      "actual": 1024
+    },
+    {
+      "width": 1024,
+      "route": "code",
+      "actual": 1024
+    },
+    {
+      "width": 1024,
+      "route": "lab",
+      "actual": 1024
+    },
+    {
+      "width": 1024,
+      "route": "story",
+      "actual": 1024
+    },
+    {
+      "width": 768,
+      "route": "home",
+      "actual": 768
+    },
+    {
+      "width": 768,
+      "route": "workspace?guide=s25-comprehensive&format=md",
+      "actual": 768
+    },
+    {
+      "width": 768,
+      "route": "search",
+      "actual": 768
+    },
+    {
+      "width": 768,
+      "route": "lectures",
+      "actual": 768
+    },
+    {
+      "width": 768,
+      "route": "code",
+      "actual": 768
+    },
+    {
+      "width": 768,
+      "route": "lab",
+      "actual": 768
+    },
+    {
+      "width": 768,
+      "route": "story",
+      "actual": 768
+    },
+    {
+      "width": 375,
+      "route": "home",
+      "actual": 375
+    },
+    {
+      "width": 375,
+      "route": "workspace?guide=s25-comprehensive&format=md",
+      "actual": 375
+    },
+    {
+      "width": 375,
+      "route": "search",
+      "actual": 375
+    },
+    {
+      "width": 375,
+      "route": "lectures",
+      "actual": 375
+    },
+    {
+      "width": 375,
+      "route": "code",
+      "actual": 375
+    },
+    {
+      "width": 375,
+      "route": "lab",
+      "actual": 375
+    },
+    {
+      "width": 375,
+      "route": "story",
+      "actual": 375
+    },
+    {
+      "width": 320,
+      "route": "home",
+      "actual": 320
+    },
+    {
+      "width": 320,
+      "route": "workspace?guide=s25-comprehensive&format=md",
+      "actual": 320
+    },
+    {
+      "width": 320,
+      "route": "search",
+      "actual": 320
+    },
+    {
+      "width": 320,
+      "route": "lectures",
+      "actual": 320
+    },
+    {
+      "width": 320,
+      "route": "code",
+      "actual": 320
+    },
+    {
+      "width": 320,
+      "route": "lab",
+      "actual": 320
+    },
+    {
+      "width": 320,
+      "route": "story",
+      "actual": 320
+    }
+  ],
+  "result": "passed"
+}

@@ -1,4 +1,9 @@
 * text=auto
+*.js text eol=lf
+*.css text eol=lf
+*.py text eol=lf
+*.json text eol=lf
 docs/originals/** -text
+docs/vendor/** -text
 docs/data/** text eol=lf
 admin/WO-004.md -text

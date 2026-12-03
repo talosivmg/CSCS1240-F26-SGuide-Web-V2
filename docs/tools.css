@@ -1,0 +1,89 @@
+
+.studio-python,.studio-lab,.lab-page{--tool-ink:#192f42;--tool-muted:#435d6d;--tool-line:#bfced3;--tool-accent:#086b62;--tool-light:#edf6f4;--tool-blue:#23465f;--tool-dark:#142d3d;color:var(--tool-ink);font-family:Inter,"Segoe UI",Arial,sans-serif;line-height:1.5;min-width:0}
+.studio-python *,.studio-lab *,.lab-page *{box-sizing:border-box}
+.studio-python h3,.studio-lab h2,.studio-lab h3,.studio-python h4{color:var(--tool-ink);margin:0}
+.studio-python h3,.studio-lab h2{font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.15;letter-spacing:-.035em}
+.studio-python h4,.lab-figure figcaption,.lab-listing h3{font:650 .88rem/1.4 Inter,"Segoe UI",Arial,sans-serif}
+.tool-hint{color:var(--tool-muted);line-height:1.5;margin:.55rem 0 1rem;font-size:1rem}
+.tool-controls,.lab-modes,.lab-selector,.lab-fields,.lab-vars{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+.tool-controls button,.lab-selector button,.lab-controls button,.lab-modes a{min-height:42px;border:1px solid var(--tool-line);border-radius:.55rem;background:white;color:var(--tool-ink);font:600 .92rem/1.2 Inter,"Segoe UI",Arial,sans-serif;padding:.55rem .85rem;cursor:pointer}
+.tool-controls button.tool-primary,.lab-controls button.tool-primary,.lab-selector button[aria-pressed=true]{background:var(--tool-accent);border-color:var(--tool-accent);color:white}
+.tool-controls button:disabled,.lab-controls button:disabled{cursor:default;color:#627180;background:#eef2f3;border-color:#d5dddf}
+.studio-lab :is(a,button,select):focus-visible,.studio-python :is(button,textarea,summary,pre):focus-visible{outline:3px solid #ae6900;outline-offset:3px}
+.studio-python,.lab-content{border:1px solid var(--tool-line);border-radius:1rem;background:#fff;padding:clamp(.85rem,2.2vw,1.5rem)}
+.py-editor-wrap{display:grid;grid-template-columns:auto minmax(0,1fr);border:1px solid #536c79;border-radius:.65rem;overflow:hidden;background:var(--tool-dark);margin:.75rem 0}
+.studio-python .py-editor,.studio-python .py-gutter,.studio-python .py-console,.studio-python .py-stdin{font:normal .91rem/1.55 "Cascadia Code",Consolas,monospace;tab-size:4}
+.studio-python .py-editor,.studio-python .py-gutter{height:clamp(13rem,32vh,22rem);border:0;border-radius:0;box-shadow:none;margin:0}
+.studio-python .py-editor{min-width:0;width:100%;padding:.8rem .9rem;color:#f0f8fa;background:transparent;resize:none;white-space:pre;outline-offset:-3px}
+.studio-python .py-gutter{background:#1c3849;color:#bed4da;text-align:right;overflow:hidden;user-select:none;padding:.8rem .6rem}
+.tool-details{margin:1rem 0;border-block:1px solid var(--tool-line);padding:.6rem 0}
+.tool-details summary{cursor:pointer;font-weight:600}
+.py-stdin{width:100%;height:4.3rem;color:var(--tool-ink);background:white;border:1px solid var(--tool-line);border-radius:.4rem;padding:.4rem;margin-top:.5rem}
+.tool-status{font-size:.9rem;font-weight:600;overflow-wrap:anywhere;margin:.7rem 0;color:var(--tool-accent)}
+.py-console{overflow:auto;background:#f2f6f7;color:var(--tool-ink);min-height:4rem;max-height:18rem;margin:.4rem 0 1rem;padding:.75rem;border-radius:.5rem;white-space:pre-wrap;overflow-wrap:anywhere}
+.py-error{color:#942f25}
+.py-state{overflow:auto;max-width:100%}
+.py-state table{width:100%;border-collapse:collapse;margin:.5rem 0;font-size:.9rem}
+.py-state :is(th,td){text-align:left;vertical-align:top;padding:.45rem .55rem;border-bottom:1px solid var(--tool-line);overflow-wrap:anywhere;white-space:normal}
+.py-state small{display:block;color:var(--tool-muted);font-family:Consolas,monospace}
+.studio-lab{width:100%}
+.studio-lab .lab-page-title{margin:0 0 1rem;font-size:clamp(2rem,4vw,3.15rem);line-height:1.1}
+.studio-python,.studio-lab{font-family:var(--body,Inter),"Segoe UI",Arial,sans-serif}
+.studio-python h3,.studio-lab h2,.studio-lab .lab-page-title{font-family:var(--display,Inter),"Segoe UI",Arial,sans-serif}
+.lab-selector{margin:0 0 .9rem}
+.lab-head{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.lab-head .tool-hint{margin-bottom:.65rem}
+.lab-kicker{font-size:.8rem;font-weight:650;letter-spacing:.035em;color:var(--tool-accent);margin:0 0 .5rem}
+.lab-modes a,.lab-source{color:var(--tool-accent);text-underline-offset:.2em}
+.lab-modes a{display:inline-flex;align-items:center;text-decoration:underline}
+.lab-fields{gap:.75rem;margin:.65rem 0 1.1rem}
+.lab-field{display:grid;gap:.15rem;font-size:.88rem;font-weight:600}
+.lab-field select{font:inherit;color:var(--tool-ink);appearance:none;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23334e57' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right .55rem center;border:1px solid var(--tool-line);border-radius:.4rem;min-height:38px;padding:.3rem 2rem .3rem .65rem}
+.lab-board{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.75rem}
+.lab-figure,.lab-listing{min-width:0;overflow:hidden;margin:0;padding:clamp(.7rem,2vw,1.1rem);border-radius:.75rem}
+.lab-figure{background:#eaf2f2;border:1px solid #ccdcdb}
+.lab-listing{background:var(--tool-dark);color:#ebf4f4}
+.lab-listing h3{color:#ebf4f4}
+.lab-listing ol{font:normal .85rem/1.65 Consolas,"Cascadia Code",monospace;overflow:auto;padding-left:2.2rem;margin:.75rem 0 0;color:#eef7f5}
+.lab-listing li{white-space:pre;min-width:max-content;border-left:3px solid transparent;padding:0 .35rem}
+.lab-listing li::marker{color:#adc5ca}
+.lab-listing li.is-line{background:#29594f;border-left-color:#9ce4b7}
+.lab-listing code{background:transparent;color:inherit;font:inherit;white-space:pre}
+.lab-state-view{display:flex;flex-direction:column;gap:.8rem;justify-content:center;min-height:13rem}
+.lab-chain{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem}
+.lab-node,.lab-null,.bits-cell{border:2px solid #a8c4c2;background:white;border-radius:.45rem}
+.lab-node{display:grid;min-width:3.6rem;padding:.4rem .4rem .25rem}
+.lab-node small,.lab-node span,.lab-null{font-size:.76rem}
+.lab-node span{border-top:1px solid #c6d6d4;margin-top:.25rem;padding-top:.2rem}
+.lab-node strong,.lab-null,.bits-cell,.sort-value{font-family:Consolas,monospace}
+.lab-null{padding:.28rem}
+.lab-link{color:#446963}
+.lab-chain .is-current,.bits-cell.is-current,.sort-col.is-current .sort-bar{background:#c3ead8;border-color:#16745e;outline:1px solid #16745e}
+.lab-vars{align-items:stretch}
+.lab-chip{display:grid;background:#f8fbfa;border:1px solid #bfd2cf;border-radius:.4rem;padding:.25rem .5rem}
+.lab-chip span{font-size:.76rem;color:var(--tool-muted)}
+.lab-chip strong{font:600 .9rem/1.4 Consolas,monospace}
+.lab-note{min-height:3rem;margin:1rem 0 .5rem;color:var(--tool-ink)}
+.lab-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;border-top:1px solid var(--tool-line);padding:.75rem 0}
+.lab-step{color:var(--tool-muted);font:600 .9rem/1.5 Consolas,monospace}
+.lab-source{font-size:.9rem}
+.sort-chart{display:flex;align-items:flex-end;justify-content:center;gap:.65rem}
+.sort-col{display:flex;align-items:center;flex-direction:column;gap:.12rem}
+.sort-col small{font-family:Consolas,monospace}
+.sort-bar{width:clamp(1.5rem,4vw,3rem);background:#86aab5;border:2px solid #517988;border-radius:.35rem .35rem 0 0}
+.sort-col.is-placed .sort-bar{background:#547565;border-color:#375e4e}
+.bits-board{display:grid;grid-template-columns:auto repeat(4,minmax(1.4rem,2.2rem));align-items:center;gap:.25rem}
+.bits-label{font-size:.88rem;font-weight:600;padding-right:.4rem}
+.bits-cell{padding:.22rem;text-align:center}
+.lab-dialog{width:min(96vw,90rem);max-width:96vw;max-height:94dvh;border:0;border-radius:1rem;padding:clamp(.75rem,2vw,1.5rem);background:#f6faf9;overflow:auto}
+.lab-dialog::backdrop{background:rgb(10 26 35/.73)}
+.lab-page{background:#edf3f3;margin:0;min-height:100dvh}
+.lab-page main{max-width:82rem;padding:clamp(.75rem,3vw,2rem);margin:auto}
+.lab-page header{display:flex;align-items:baseline;justify-content:space-between;gap:.65rem;flex-wrap:wrap;margin-bottom:1rem}
+.lab-page header h1{font-size:clamp(1.5rem,3vw,2.25rem);margin:0}
+.lab-page header a{color:var(--tool-accent)}
+.lab-page.embed main{padding:.3rem}
+.lab-page header[hidden]{display:none}
+@media(max-width:425px){.lab-node span{display:none}.lab-controls{position:sticky;bottom:0;background:white;z-index:1}}
+@media(max-width:575px){.lab-modes{gap:.4rem}.lab-modes a,.lab-modes button,.lab-selector button{padding:.4rem .55rem}.lab-head{gap:0}.studio-python,.lab-content{border-radius:.65rem}.lab-node{min-width:3rem}.lab-chain{gap:.1rem}}
+

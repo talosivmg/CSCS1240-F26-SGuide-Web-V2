@@ -1,0 +1,20 @@
+{
+  "workOrder": "WO-004",
+  "specification": "Creative Specification Revision 1.2",
+  "role": "Developer 02",
+  "phase": "deployment candidate",
+  "site": "Python Learning Studio",
+  "sourceRevision": "feb9ca208236f06ef9da52329f71e04a2b3d1610",
+  "v1Release": "6bc2edc458ba8e98ef80c8445c8e2ab3e35e92cc",
+  "sourceBranch": "main",
+  "publishDirectory": "/docs",
+  "checks": {
+    "source": "passed",
+    "runtime": "passed locally",
+    "layout": "passed locally",
+    "accessibility": "seven routes passed automated WCAG A/AA checks",
+    "publicDeployment": "pending",
+    "synchronization": "in final browser verification"
+  },
+  "pendingIntegration": "Owner identification and authorization of the animation pilot."
+}

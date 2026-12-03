@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual laboratory · Python Learning Studio</title>
+<link rel="stylesheet" href="./tools.css">
+</head>
+<body class="lab-page">
+<main>
+<header><h1>Visual laboratory</h1><a href="./#lab">Open Python Learning Studio</a></header>
+<div id="laboratory"></div>
+<noscript>The simulations need JavaScript. <a href="https://github.com/talosivmg/CSCS1240-F26-Study-Guides">Read the study guides</a>.</noscript>
+</main>
+<script type="module">
+import {renderLab} from "./lab.js";
+const params = new URLSearchParams(location.search);
+if (params.get("embed") === "1") {
+  document.body.classList.add("embed");
+  document.querySelector("header").hidden = true;
+} else {
+  params.set("standalone", "1");
+}
+renderLab(document.querySelector("#laboratory"), params);
+</script>
+</body></html>
+

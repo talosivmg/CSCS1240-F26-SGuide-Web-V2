@@ -1,0 +1,18 @@
+{
+  "status": "Embedded lecture connected.",
+  "positionEvents": [
+    0,
+    1.093691026702881,
+    2.1409902117156983
+  ],
+  "fallback": "https://youtu.be/eU49LGG63rM?t=2",
+  "finished": true,
+  "afterSeek": [
+    0,
+    1.093691026702881,
+    2.1409902117156983,
+    3106
+  ],
+  "checkedUTC": "2026-12-03T02:03:32.149Z",
+  "origin": "Localhost; Google Chrome headless; real YouTube IFrame API, no simulated data"
+}
